@@ -13,7 +13,7 @@ Trace beef from the farm to the butchery shelf on Ethereum, using smart contract
 - **4 smart contracts** that call each other
 - **3 Merkle trees** (approved farmers, shipment packs, temperature readings)
 - **8 roles** (admin, farmer, vet, abattoir, halal certifier, transporter, butchery, regulator)
-- **40 automated tests** and a **7-scene demo**
+- ** automated tests** and a **7-scene demo**
 
 ## Project structure
 
