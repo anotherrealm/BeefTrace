@@ -20,17 +20,17 @@ Trace beef from the farm to the butchery shelf on Ethereum, using smart contract
 ```
 beefchain/
 ├── contracts/
-│   ├── BeefRegistry.sol        Member A  roles, approved farmers, live animals
-│   ├── BeefProcessing.sol      Member B  slaughter, vet, halal, shipments, recalls
-│   ├── FairMarket.sol          Member C  price floor, sales, payment
-│   ├── ColdChainLog.sol        Member C  truck temperature log
+│   ├── BeefRegistry.sol        SHEM  roles, approved farmers, live animals
+│   ├── BeefProcessing.sol      lEE  slaughter, vet, halal, shipments, recalls
+│   ├── FairMarket.sol          Cecil -  price floor, sales, payment
+│   ├── ColdChainLog.sol        CECIL  truck temperature log
 │   ├── lib/Roles.sol           shared role names
 │   └── interfaces/             how the contracts talk to each other
 ├── merkle/                     JavaScript that builds the trees and proofs
-│   ├── farmerWhitelist.js      Member A
-│   ├── packManifest.js         Member B
-│   └── coldChain.js            Member C
-├── test/                       40 tests (one file per member, plus end to end)
+│   ├── farmerWhitelist.js      SHEM
+│   ├── packManifest.js         LEE
+│   └── coldChain.js            CECIL
+├── test/                       tests (one file per member, plus end to end)
 ├── scripts/
 │   ├── deploy.js               deploys and connects the four contracts
 │   ├── demo.js                 the full story (has a SETTINGS block to change it)
