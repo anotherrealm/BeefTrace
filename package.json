@@ -1,0 +1,19 @@
+{
+  "name": "beef-trace",
+  "version": "2.0.0",
+  "description": "Beef traceability on Ethereum with Merkle trees: farm to shelf, halal, fair prices, recalls",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "node": "hardhat node",
+    "deploy": "hardhat run scripts/deploy.js --network localhost",
+    "demo": "hardhat run scripts/demo.js",
+    "remix:inputs": "node scripts/remix-inputs.js"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "@openzeppelin/contracts": "^5.6.1",
+    "@openzeppelin/merkle-tree": "^1.0.8",
+    "hardhat": "^2.30.0"
+  }
+}
